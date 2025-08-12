@@ -50,6 +50,12 @@ This tool provides a hands-on way to understand the fundamental concepts behind 
 
 ### 🎬 Demo
 
-You can see a live demo of the tool here:
-[View Demo](https://drive.google.com/file/d/1kFsGIv7jhKUyPLT2vS0Fg-Oda2Tamz6P/view?usp=sharing)
+
+Try the live tool here:
+[Tokenizer Visualization Tool (Live on Vercel)](https://tokenizer-ebon.vercel.app/)
+
+Or watch the demo video here:
+[View Demo Video](https://drive.google.com/file/d/1kFsGIv7jhKUyPLT2vS0Fg-Oda2Tamz6P/view?usp=sharing)
+
+
 
